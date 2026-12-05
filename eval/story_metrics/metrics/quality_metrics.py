@@ -17,7 +17,6 @@ from typing import Any
 
 import cv2
 import numpy as np
-from PIL import Image
 
 from .common import MetricResult, load_image
 

@@ -37,12 +37,9 @@ def background_sharpness(hero_image: Image.Image) -> MetricResult:
 
     Expected ordering: Blurred < Auto < Sharp. Used to verify background_focus.
     """
-    import itertools
-
     w, h = hero_image.size
     bw = int(w * 0.45)
     bh = int(h * 0.45)
-    bg = Image.new("RGB", (w, h), (0, 0, 0))
     # composite corner crops as background proxy
     corners = [
         hero_image.crop((0, 0, bw, bh)),
