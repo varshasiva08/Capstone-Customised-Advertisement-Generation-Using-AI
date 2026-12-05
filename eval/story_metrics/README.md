@@ -80,45 +80,83 @@ eval/results/story_metrics/
 | Final ad | Brand-card OCR accuracy | Higher |
 | Final ad | Duration/fps/resolution vs target | Closer to target |
 
-## Usage
+## Usage — single command (recommended)
 
-1. Define benchmark cases in `benchmark_cases.yaml`.
-2. Place each model's exported storyboard outputs under its own folder and run:
+Run the whole pipeline in one go. It normalizes, scores, aggregates, reports,
+and builds the Word document automatically:
 
-   ```powershell
-   python eval/story_metrics/adapters/normalize_outputs.py ^
-     --benchmark eval/story_metrics/benchmark_cases.yaml ^
-     --assets-root path/to/all_model_outputs ^
-     --models ADFidelity OpenAI Gemini ^
-     --output eval/results/story_metrics/manifests/main.csv
-   ```
+```powershell
+python eval/story_metrics/pipeline.py ^
+  --models ADFidelity,Gemini,OpenAI ^
+  --assets-root path/to/all_model_outputs ^
+  --samples 12 ^
+  --device cpu
+```
 
-3. Score every case:
+What it does, in order:
 
-   ```powershell
-   python eval/story_metrics/score_storyboard.py ^
-     --manifest eval/results/story_metrics/manifests/main.csv ^
-     --benchmark eval/story_metrics/benchmark_cases.yaml ^
-     --output-dir eval/results/story_metrics ^
-     --samples 24
-   ```
+1. `normalize_outputs.py`   -> builds `eval/results/story_metrics/manifests/main.csv`
+2. `score_storyboard.py`    -> scores every case (CLIP + objective metrics)
+3. `aggregate_results.py`   -> mean ± SD / bootstrap CI + paired Wilcoxon tests
+4. `make_report.py`         -> Markdown report + methods text
+5. `make_word_doc.py`       -> combined Word document
 
-4. Aggregate:
+Skip the Word document with `--skip-word-doc`.
 
-   ```powershell
-   python eval/story_metrics/aggregate_results.py ^
-     --metrics eval/results/story_metrics/tables/metrics_all.csv ^
-     --human eval/results/story_metrics/human/human_summary.csv ^
-     --output-dir eval/results/story_metrics/tables
-   ```
+### Step-by-step (if you prefer to run manually)
 
-5. Report:
+```powershell
+# 1. Build the manifest from model output folders
+python eval/story_metrics/adapters/normalize_outputs.py ^
+  --benchmark eval/story_metrics/benchmark_cases.yaml ^
+  --assets-root path/to/all_model_outputs ^
+  --models ADFidelity,Gemini,OpenAI ^
+  --output eval/results/story_metrics/manifests/main.csv
 
-   ```powershell
-   python eval/story_metrics/make_report.py ^
-     --tables-dir eval/results/story_metrics/tables ^
-     --output-dir eval/results/story_metrics/reports
-   ```
+# 2. Score every case
+python eval/story_metrics/score_storyboard.py ^
+  --manifest eval/results/story_metrics/manifests/main.csv ^
+  --benchmark eval/story_metrics/benchmark_cases.yaml ^
+  --output-dir eval/results/story_metrics ^
+  --samples 12
+
+# 3. Aggregate + statistics
+python eval/story_metrics/aggregate_results.py ^
+  --metrics eval/results/story_metrics/tables/metrics_all.csv ^
+  --output-dir eval/results/story_metrics/tables
+
+# 4. Markdown report + methods text
+python eval/story_metrics/make_report.py ^
+  --tables-dir eval/results/story_metrics/tables ^
+  --output-dir eval/results/story_metrics/reports
+
+# 5. Combined Word document
+python eval/story_metrics/make_word_doc.py
+```
+
+### Adding a new model (e.g. Gemini, OpenAI, Neon)
+
+Drop its exported storyboard videos into:
+
+    <assets-root>/<ModelName>/<case_id>/final.mp4
+
+Then re-run the pipeline with the new model name added to `--models`. No code
+changes are needed — the same fixed benchmark, prompts, and scoring apply to
+every model.
+
+### Reproducing an existing model's results
+
+The ADFidelity story-mode MP4s are already committed under:
+
+    eval/results/story_metrics/adfidelity/
+
+To regenerate ADFidelity results:
+
+```powershell
+python eval/story_metrics/pipeline.py ^
+  --models ADFidelity ^
+  --assets-root eval/results/story_metrics ^
+```
 
 ## Constraints
 

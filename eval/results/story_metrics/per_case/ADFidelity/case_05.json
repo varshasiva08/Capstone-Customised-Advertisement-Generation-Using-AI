@@ -17,16 +17,16 @@
     "reason": ""
   },
   "temporal_flicker": {
-    "value": 0.4664,
+    "value": 0.193,
     "unit": "flicker index (1-SSIM)",
-    "note": "mean SSIM=0.5336 over 11 adjacent pairs; lower flicker = smoother",
+    "note": "mean SSIM=0.807 over 11 adjacent pairs; lower flicker = smoother",
     "status": "Measured",
     "reason": ""
   },
   "optical_flow_jerk": {
-    "value": 5.0665,
+    "value": 2.847,
     "unit": "flow magnitude std (px/frame)",
-    "note": "mean flow magnitude=8.2642; lower jerk = smoother motion",
+    "note": "mean flow magnitude=4.9525; lower jerk = smoother motion",
     "status": "Measured",
     "reason": ""
   },
@@ -45,7 +45,7 @@
     "reason": "no hero image"
   },
   "clip_video_prompt_adherence": {
-    "value": 19.6946,
+    "value": 19.6619,
     "unit": "CLIP logit",
     "note": "mean over 11 sampled frames; higher = better",
     "status": "Measured",
@@ -73,7 +73,7 @@
     "reason": "no hero image"
   },
   "background_stability": {
-    "value": 0.5335,
+    "value": 0.7748,
     "unit": "border SSIM",
     "note": "mean over 11 adjacent frame pairs; higher = stable background",
     "status": "Measured",
@@ -122,21 +122,21 @@
     "reason": "reserved for human-labelled artifact review in human study"
   },
   "walk_displacement": {
-    "value": 8.2642,
+    "value": 4.9525,
     "unit": "mean flow magnitude (px/frame)",
     "note": "higher = stronger forward walk motion",
     "status": "Measured",
     "reason": ""
   },
   "sway_oscillation": {
-    "value": 11.5299,
+    "value": 7.3295,
     "unit": "lateral flow std (px)",
     "note": "higher = more side-to-side sway oscillation",
     "status": "Measured",
     "reason": ""
   },
   "push_in_zoom": {
-    "value": 0.0587,
+    "value": 1.1705,
     "unit": "mean radial flow (px/frame)",
     "note": "positive = expansion toward center (push-in); near-zero = static",
     "status": "Measured",

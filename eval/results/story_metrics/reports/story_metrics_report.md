@@ -26,29 +26,29 @@ valid value; `n_failed` counts missing/failed outputs (not dropped).
 |---|---|---|
 | audio_info |  ±  (n=0, fail=0) | — |
 | background_sharpness |  ±  (n=0, fail=0) | Blurred<Auto<Sharp |
-| background_stability | 0.6284 ± 0.0841 (n=5, fail=0) | higher |
+| background_stability | 0.6766 ± 0.0853 (n=5, fail=0) | higher |
 | brand_card_ocr |  ±  (n=0, fail=0) | higher |
 | brisque |  ±  (n=0, fail=0) | lower |
 | clip_background_match |  ±  (n=0, fail=0) | higher |
 | clip_product_similarity |  ±  (n=0, fail=0) | higher |
 | clip_prompt_adherence |  ±  (n=0, fail=0) | higher |
 | clip_subject_consistency |  ±  (n=0, fail=0) | higher |
-| clip_video_prompt_adherence | 23.7486 ± 3.4314 (n=5, fail=0) | higher |
+| clip_video_prompt_adherence | 23.7420 ± 3.4411 (n=5, fail=0) | higher |
 | duration_vs_target | 0.0000 ± 0.0000 (n=5, fail=0) | closer to 0 |
 | face_detection_rate |  ±  (n=0, fail=0) | higher |
 | identity_similarity |  ±  (n=0, fail=0) | higher |
 | image_sharpness |  ±  (n=0, fail=0) | higher |
 | niqe |  ±  (n=0, fail=0) | lower |
-| optical_flow_jerk | 4.7502 ± 1.6330 (n=5, fail=0) | lower |
+| optical_flow_jerk | 4.3063 ± 1.8168 (n=5, fail=0) | lower |
 | perceived_attribute_agreement |  ±  (n=0, fail=0) | higher |
 | pose_adherence |  ±  (n=0, fail=0) | higher |
 | product_artifact_rate |  ±  (n=0, fail=0) | lower |
 | product_similarity |  ±  (n=0, fail=0) | higher |
 | product_visibility_rate | 1.0000 ± 0.0000 (n=5, fail=0) | higher |
-| push_in_zoom | 0.4890 ± 0.7459 (n=5, fail=0) | positive |
-| sway_oscillation | 7.8604 ± 3.0547 (n=5, fail=0) | motion present |
-| temporal_flicker | 0.3453 ± 0.1092 (n=5, fail=0) | lower |
-| walk_displacement | 6.3237 ± 1.7435 (n=5, fail=0) | motion present |
+| push_in_zoom | 0.7114 ± 0.7513 (n=5, fail=0) | positive |
+| sway_oscillation | 7.0203 ± 2.2701 (n=5, fail=0) | motion present |
+| temporal_flicker | 0.2906 ± 0.1016 (n=5, fail=0) | lower |
+| walk_displacement | 5.6613 ± 1.4212 (n=5, fail=0) | motion present |
 
 ## 3. Paired statistical comparisons
 
