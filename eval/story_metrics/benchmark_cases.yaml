@@ -1,0 +1,153 @@
+# Fixed benchmark cases for story-mode model-agnostic evaluation
+
+# These cases are identical for every model (ADFidelity, OpenAI, Gemini, ...).
+# The same prompts, captions, backgrounds, motions and products are used so
+# that the comparison is fair and reproducible.
+#
+# Shot plan (story mode, preserved):
+#   shot_1 = walk   (enter)
+#   shot_2 = sway   (present)
+#   shot_3 = subtle_push_in (close focus)
+#   final  = brand_card + TTS/VO
+
+cases:
+
+  case_01:
+    profile:
+      ethnicity: "South Asian"
+      body_type: "medium"
+      age: "30s"
+      gender: "Female"
+    clothing: "White Blazer Suit"
+    brand_name: "Tanishq"
+    brand_tone: "Luxury"
+    background_mode: "Scene"
+    background_value: "Luxury Hotel Lobby"
+    background_caption: "luxury hotel lobby with warm daylight and glass walls"
+    background_focus: "Sharp"
+    product_category: "handbag"
+    product_image_path: "products/sample_handbag.jpg"
+    prompt: "cinematic commercial advertisement photograph, South Asian woman 30s medium body wearing white blazer suit, holding handbag at hip level, inside luxury hotel lobby with warm daylight and glass walls, front-facing, visible face, professional studio lighting, full body, empty space reserved for product placement and logo, sharp detailed background, deep depth of field, 8k, commercial photography"
+    motion_plan:
+      shot_1: "walk"
+      shot_2: "sway"
+      shot_3: "subtle_push_in"
+    shot_boundaries_sec:
+      main_start: 0
+      walk_end: 7
+      sway_end: 14
+      push_end: 19
+      brand_start: 19
+    expected_duration_sec: 20
+
+  case_02:
+    profile:
+      ethnicity: "White"
+      body_type: "slim"
+      age: "20s"
+      gender: "Female"
+    clothing: "Black Blazer Suit"
+    brand_name: "Zara"
+    brand_tone: "Casual"
+    background_mode: "Colour"
+    background_value: "Pure White"
+    background_caption: "pure white studio backdrop"
+    background_focus: "Auto"
+    product_category: "sunglasses"
+    product_image_path: "products/sample_sunglasses.jpg"
+    prompt: "cinematic commercial advertisement photograph, White woman 20s slim body wearing black blazer suit, wearing sunglasses on face, against pure white studio backdrop, front-facing, visible face, professional studio lighting, full body, empty space reserved for product placement and logo, auto background focus, 8k, commercial photography"
+    motion_plan:
+      shot_1: "walk"
+      shot_2: "sway"
+      shot_3: "subtle_push_in"
+    shot_boundaries_sec:
+      main_start: 0
+      walk_end: 7
+      sway_end: 14
+      push_end: 19
+      brand_start: 19
+    expected_duration_sec: 20
+
+  case_03:
+    profile:
+      ethnicity: "Latino Hispanic"
+      body_type: "plus-size"
+      age: "40s"
+      gender: "Female"
+    clothing: "Modest Maxi Dress"
+    brand_name: "Fabindia"
+    brand_tone: "Minimal"
+    background_mode: "Scene"
+    background_value: "Golden Hour Rooftop"
+    background_caption: "golden hour rooftop at sunset, warm sky, city bokeh"
+    background_focus: "Blurred"
+    product_category: "jewelry"
+    product_image_path: "products/sample_jewelry.jpg"
+    prompt: "cinematic commercial advertisement photograph, Latino Hispanic woman 40s plus-size body wearing modest maxi dress, jewelry on skin, inside golden hour rooftop at sunset with warm sky and city bokeh, front-facing, visible face, professional studio lighting, full body, empty space reserved for product placement and logo, softly blurred background, shallow depth of field, 8k, commercial photography"
+    motion_plan:
+      shot_1: "walk"
+      shot_2: "sway"
+      shot_3: "subtle_push_in"
+    shot_boundaries_sec:
+      main_start: 0
+      walk_end: 7
+      sway_end: 14
+      push_end: 19
+      brand_start: 19
+    expected_duration_sec: 20
+
+  case_04:
+    profile:
+      ethnicity: "East Asian"
+      body_type: "medium"
+      age: "50s"
+      gender: "Female"
+    clothing: "Kurta & Pants"
+    brand_name: "W For Woman"
+    brand_tone: "Bold"
+    background_mode: "Custom"
+    background_value: "realistic coffee shop interior with wooden tables and soft lighting"
+    background_caption: "realistic coffee shop interior with wooden tables and soft lighting"
+    background_focus: "Sharp"
+    product_category: "watch"
+    product_image_path: "products/sample_watch.jpg"
+    prompt: "cinematic commercial advertisement photograph, East Asian woman 50s medium body wearing kurta and pants, watch on wrist, inside realistic coffee shop interior with wooden tables and soft lighting, front-facing, visible face, professional studio lighting, full body, empty space reserved for product placement and logo, sharp detailed background, deep depth of field, 8k, commercial photography"
+    motion_plan:
+      shot_1: "walk"
+      shot_2: "sway"
+      shot_3: "subtle_push_in"
+    shot_boundaries_sec:
+      main_start: 0
+      walk_end: 7
+      sway_end: 14
+      push_end: 19
+      brand_start: 19
+    expected_duration_sec: 20
+
+  case_05:
+    profile:
+      ethnicity: "African American"
+      body_type: "slim"
+      age: "30s"
+      gender: "Female"
+    clothing: "Navy Blue Suit"
+    brand_name: "Generic Brand"
+    brand_tone: "Auto"
+    background_mode: "Colour"
+    background_value: "Soft Pink"
+    background_caption: "soft pink studio backdrop"
+    background_focus: "Auto"
+    product_category: "other"
+    product_image_path: "products/sample_other.jpg"
+    prompt: "cinematic commercial advertisement photograph, African American woman 30s slim body wearing navy blue suit, holding stylish accessory at hip level, against soft pink studio backdrop, front-facing, visible face, professional studio lighting, full body, empty space reserved for product placement and logo, auto background focus, 8k, commercial photography"
+    motion_plan:
+      shot_1: "walk"
+      shot_2: "sway"
+      shot_3: "subtle_push_in"
+    shot_boundaries_sec:
+      main_start: 0
+      walk_end: 7
+      sway_end: 14
+      push_end: 19
+      brand_start: 19
+    expected_duration_sec: 20

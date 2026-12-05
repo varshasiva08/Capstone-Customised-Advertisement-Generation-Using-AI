@@ -1,0 +1,17 @@
+# Additional dependencies for the story-mode model-agnostic metrics suite.
+# Core deps (streamlit, pyyaml, requests, python-dotenv, opencv, torch, etc.)
+# are already in requirements.txt / requirements-eval.txt.
+
+-r requirements-eval.txt
+
+# Optional quality metrics (degrade gracefully if missing)
+pyiqa
+
+# OCR for brand-card verification (also needs the Tesseract binary on Windows)
+pytesseract
+
+# Pose adherence (reserved slot; degrades gracefully if missing)
+mediapipe
+
+# Statistics
+scipy

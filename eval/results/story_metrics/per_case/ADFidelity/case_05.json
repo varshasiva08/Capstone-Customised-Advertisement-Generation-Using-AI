@@ -1,0 +1,185 @@
+{
+  "case_id": "case_05",
+  "model": "ADFidelity",
+  "status": "ok",
+  "video_path": "eval\\results\\story_metrics\\_test_assets\\ADFidelity\\case_05\\final.mp4",
+  "hero_path": "",
+  "video_duration_sec": 20.0,
+  "video_fps": 16.0,
+  "video_width": 640,
+  "video_height": 640,
+  "video_n_frames": 320,
+  "duration_vs_target": {
+    "value": 0.0,
+    "unit": "seconds",
+    "note": "actual=20.0s target=20.0s; lower diff = closer to target",
+    "status": "Measured",
+    "reason": ""
+  },
+  "temporal_flicker": {
+    "value": 0.4664,
+    "unit": "flicker index (1-SSIM)",
+    "note": "mean SSIM=0.5336 over 11 adjacent pairs; lower flicker = smoother",
+    "status": "Measured",
+    "reason": ""
+  },
+  "optical_flow_jerk": {
+    "value": 5.0665,
+    "unit": "flow magnitude std (px/frame)",
+    "note": "mean flow magnitude=8.2642; lower jerk = smoother motion",
+    "status": "Measured",
+    "reason": ""
+  },
+  "clip_prompt_adherence": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no hero image"
+  },
+  "clip_background_match": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no hero image"
+  },
+  "clip_video_prompt_adherence": {
+    "value": 19.6946,
+    "unit": "CLIP logit",
+    "note": "mean over 11 sampled frames; higher = better",
+    "status": "Measured",
+    "reason": ""
+  },
+  "clip_subject_consistency": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no hero image"
+  },
+  "clip_product_similarity": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no product image"
+  },
+  "background_sharpness": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no hero image"
+  },
+  "background_stability": {
+    "value": 0.5335,
+    "unit": "border SSIM",
+    "note": "mean over 11 adjacent frame pairs; higher = stable background",
+    "status": "Measured",
+    "reason": ""
+  },
+  "face_detection_rate": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "missing hero or video"
+  },
+  "identity_similarity": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "missing hero or video"
+  },
+  "perceived_attribute_agreement": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "FairFace/DeepFace classifier not wired; perceived attribute agreement reserved"
+  },
+  "product_visibility_rate": {
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "11/11 frames above threshold 0.2; higher = product visible",
+    "status": "Measured",
+    "reason": ""
+  },
+  "product_similarity": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no product image"
+  },
+  "product_artifact_rate": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "reserved for human-labelled artifact review in human study"
+  },
+  "walk_displacement": {
+    "value": 8.2642,
+    "unit": "mean flow magnitude (px/frame)",
+    "note": "higher = stronger forward walk motion",
+    "status": "Measured",
+    "reason": ""
+  },
+  "sway_oscillation": {
+    "value": 11.5299,
+    "unit": "lateral flow std (px)",
+    "note": "higher = more side-to-side sway oscillation",
+    "status": "Measured",
+    "reason": ""
+  },
+  "push_in_zoom": {
+    "value": 0.0587,
+    "unit": "mean radial flow (px/frame)",
+    "note": "positive = expansion toward center (push-in); near-zero = static",
+    "status": "Measured",
+    "reason": ""
+  },
+  "pose_adherence": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "MediaPipe/OpenPose pose adherence reserved; dependency not wired"
+  },
+  "image_sharpness": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no hero image"
+  },
+  "niqe": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no hero image"
+  },
+  "brisque": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Not measured",
+    "reason": "no hero image"
+  },
+  "brand_card_ocr": {
+    "value": null,
+    "unit": "",
+    "note": "",
+    "status": "Unavailable",
+    "reason": "pytesseract/tesseract not installed"
+  },
+  "audio_info": {
+    "audio_present": null,
+    "audio_duration_sec": null,
+    "audio_peak_db": null
+  }
+}

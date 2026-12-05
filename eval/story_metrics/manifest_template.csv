@@ -1,0 +1,1 @@
+case_id,model,run_id,seed,prompt,profile_json,background_mode,background_value,background_focus,context,product_category,product_image_path,hero_path,video_path,shot_boundaries_json,generation_time_sec,estimated_cost_usd,generation_gate_score,status,notes
