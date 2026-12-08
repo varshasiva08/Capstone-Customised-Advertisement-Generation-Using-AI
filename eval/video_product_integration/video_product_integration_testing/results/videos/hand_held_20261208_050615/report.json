@@ -1,0 +1,398 @@
+{
+    "test_type": "automatic_video_placement",
+    "input_file": "eval/video_product_integration/inputs/handbag/placement_videos/hand_held.mp4",
+    "video_duration_seconds": 20.0,
+    "fps": 30.0,
+    "sample_interval_seconds": 1.0,
+    "total_sampled_frames": 20,
+    "handbag_present": true,
+    "handbag_detection_rate_percent": 100.0,
+    "segmentation_available_frames": 10,
+    "carrying_frames": 10,
+    "classified_frames": 10,
+    "detected_position": "hand_held",
+    "position_frame_counts": {
+        "hand_held": 10,
+        "elbow_held": 0,
+        "shoulder_carried": 0
+    },
+    "pass_frames": 10,
+    "inconclusive_frames": 0,
+    "fail_frames": 0,
+    "not_applicable_frames": 10,
+    "overall_status": "PASS",
+    "reason": "hand_held was consistently detected in 10 of 10 carrying frames (100.0%)",
+    "frame_results": [
+        {
+            "timestamp_seconds": 0.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4851,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0477,
+                    "elbow_held": 0.1122,
+                    "shoulder_carried": 0.121
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    397.29,
+                    611.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 1.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4111,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0492,
+                    "elbow_held": 0.1123,
+                    "shoulder_carried": 0.1247
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    393.9,
+                    612.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 2.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4655,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0501,
+                    "elbow_held": 0.1152,
+                    "shoulder_carried": 0.1258
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    392.18,
+                    611.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 3.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4077,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0518,
+                    "elbow_held": 0.1195,
+                    "shoulder_carried": 0.128
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    388.07,
+                    620.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 4.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4294,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0523,
+                    "elbow_held": 0.1219,
+                    "shoulder_carried": 0.1323
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    385.5,
+                    622.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 5.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4895,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0539,
+                    "elbow_held": 0.1228,
+                    "shoulder_carried": 0.1325
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    385.52,
+                    619.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 6.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4141,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0524,
+                    "elbow_held": 0.1215,
+                    "shoulder_carried": 0.1296
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    387.28,
+                    624.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 7.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.4731,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0515,
+                    "elbow_held": 0.1169,
+                    "shoulder_carried": 0.1262
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    390.6,
+                    613.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 8.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.5311,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0504,
+                    "elbow_held": 0.118,
+                    "shoulder_carried": 0.1266
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    392.18,
+                    615.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 9.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": true,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "PASS",
+                "detected_position": "hand_held",
+                "reason": "Carrying position matched the calibrated distance conditions",
+                "handbag_confidence": 0.5419,
+                "normalized_distances": {
+                    "reference_method": "segmentation_mask_nearest_distance",
+                    "finger_held": 0.0495,
+                    "elbow_held": 0.1114,
+                    "shoulder_carried": 0.1227
+                },
+                "physical_grip_verified": false,
+                "bag_reference_point": [
+                    398.18,
+                    604.0
+                ],
+                "reference_method": "segmentation_mask_nearest_distance"
+            }
+        },
+        {
+            "timestamp_seconds": 10.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 11.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 12.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 13.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 14.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 15.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 16.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 17.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 18.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        },
+        {
+            "timestamp_seconds": 19.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "Person or body landmarks not detected"
+            }
+        }
+    ],
+    "timestamp": "2026-12-08T05:06:39.060754"
+}

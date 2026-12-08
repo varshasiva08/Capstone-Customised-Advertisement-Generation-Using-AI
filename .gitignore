@@ -8,6 +8,7 @@ secrets*.json
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 *.egg-info/
 venv/
 .venv/
@@ -57,3 +58,4 @@ rater3_key_PRIVATE.csv
 _archive/
 Paper_Drafts/
 .pytest_cache/
+.venv-project/
