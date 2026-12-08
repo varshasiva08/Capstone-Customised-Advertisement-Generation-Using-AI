@@ -1,0 +1,272 @@
+{
+    "test_type": "automatic_video_placement",
+    "input_file": "eval/video_product_integration/results/handbag_ad.mp4",
+    "video_duration_seconds": 20.0,
+    "fps": 30.0,
+    "sample_interval_seconds": 1.0,
+    "total_sampled_frames": 20,
+    "handbag_present": true,
+    "handbag_detection_rate_percent": 10.0,
+    "segmentation_available_frames": 0,
+    "carrying_frames": 2,
+    "classified_frames": 0,
+    "detected_position": null,
+    "position_frame_counts": {
+        "hand_held": 0,
+        "elbow_held": 0,
+        "shoulder_carried": 0
+    },
+    "pass_frames": 0,
+    "inconclusive_frames": 2,
+    "fail_frames": 0,
+    "not_applicable_frames": 18,
+    "overall_status": "INCONCLUSIVE",
+    "reason": "Not enough frames contained both a handbag and a detected person",
+    "frame_results": [
+        {
+            "timestamp_seconds": 0.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 1.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 2.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 3.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 4.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 5.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "INCONCLUSIVE",
+                "detected_position": null,
+                "reason": "Valid handbag segmentation mask unavailable",
+                "handbag_confidence": 0.2771,
+                "physical_grip_verified": false
+            }
+        },
+        {
+            "timestamp_seconds": 6.0,
+            "handbag_detected": true,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "INCONCLUSIVE",
+                "detected_position": null,
+                "reason": "Valid handbag segmentation mask unavailable",
+                "handbag_confidence": 0.1189,
+                "physical_grip_verified": false
+            }
+        },
+        {
+            "timestamp_seconds": 7.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 8.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 9.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": true,
+            "hands_detected": 1,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 10.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 11.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 12.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 13.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 14.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 15.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 16.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 17.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 18.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        },
+        {
+            "timestamp_seconds": 19.0,
+            "handbag_detected": false,
+            "handbag_segmentation_available": false,
+            "person_detected": false,
+            "hands_detected": 0,
+            "evaluation": {
+                "status": "NOT_APPLICABLE",
+                "detected_position": null,
+                "reason": "No handbag detected"
+            }
+        }
+    ],
+    "timestamp": "2026-12-08T05:08:33.797802"
+}
